@@ -3,6 +3,14 @@
   <channel>
     <title>TermRoad</title>
     <item>
+      <title>Version 2.0.0</title>
+      <pubDate>Sat, 12 Dec 2026 18:45:21 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/TermRoad/releases/releases/download/v2.0.0/TermRoad-2.0.0.zip" length="33516327" type="application/octet-stream" sparkle:edSignature="ov0p7jon+t7HcWBBpiwuCfoV3Q3NzGUXNKmcuHOu/ZsHjgnWqv3kCLtaez4pA+uxO5R8dC55YW7MbWi0zl/QAg==" />
+    </item>
+    <item>
       <title>Version 1.1.3</title>
       <pubDate>Sat, 14 Nov 2026 18:53:40 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
